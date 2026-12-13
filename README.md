@@ -1,1 +1,2 @@
-# Cybernetic-Cat
+# Gambler Upload
+Apologies for the messy repository, essentially I stuffed up my commits and now my game for the Cranked to 11 game jam are now placed on top of Cybernetic-Cat from an earlier game jam of mine, to be clear these are two **individual games** and I just stuffed up the commits. Essentially anything from the 7th of December 2026 are for the Gambler game. Anything else is from the other game. Yes I will fix it soon, but that's just what's happened.
