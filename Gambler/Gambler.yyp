@@ -29,6 +29,7 @@
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"countScript","path":"scripts/countScript/countScript.yy",},},
     {"id":{"name":"gamePlayLoop","path":"scripts/gamePlayLoop/gamePlayLoop.yy",},},
+    {"id":{"name":"Script4","path":"scripts/Script4/Script4.yy",},},
     {"id":{"name":"storeHandle","path":"scripts/storeHandle/storeHandle.yy",},},
     {"id":{"name":"sCogs","path":"sprites/sCogs/sCogs.yy",},},
     {"id":{"name":"sHand","path":"sprites/sHand/sHand.yy",},},

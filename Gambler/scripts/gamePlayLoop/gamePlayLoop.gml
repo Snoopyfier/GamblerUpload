@@ -1,7 +1,7 @@
 function playMana()
 {
 	
-	if roll = 0 and keyboard_check_pressed(vk_space)
+	if roll = 0 and mouse_check_button_pressed(mb_left) and shop == 0
 	{
 		leftHand = irandom_range(0,5);
 		rightHand = irandom_range(0,5);
