@@ -30,6 +30,7 @@
     {"id":{"name":"countScript","path":"scripts/countScript/countScript.yy",},},
     {"id":{"name":"gamePlayLoop","path":"scripts/gamePlayLoop/gamePlayLoop.yy",},},
     {"id":{"name":"storeHandle","path":"scripts/storeHandle/storeHandle.yy",},},
+    {"id":{"name":"sCogs","path":"sprites/sCogs/sCogs.yy",},},
     {"id":{"name":"sHand","path":"sprites/sHand/sHand.yy",},},
     {"id":{"name":"sNumbers","path":"sprites/sNumbers/sNumbers.yy",},},
     {"id":{"name":"sReload","path":"sprites/sReload/sReload.yy",},},

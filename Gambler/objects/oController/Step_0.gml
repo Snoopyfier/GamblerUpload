@@ -4,6 +4,5 @@ if turn == 0
 	storeHandle();
 	resolveScale();
 	playResolvePile();
-	playEndStep();
-	
+	playEndStep();	
 }
