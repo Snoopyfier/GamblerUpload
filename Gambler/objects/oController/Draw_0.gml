@@ -13,4 +13,4 @@ if drawAfk == 1
 	draw_text_ext_transformed(room_width / 2 - 200, 20, "Click anywhere to roll", 10, 400, 2, 2, 0);
 }
 
-storeDraw();
+storeDraw(20,30);

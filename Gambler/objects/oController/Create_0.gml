@@ -15,3 +15,7 @@ rightHand = 0;
 mana = 0;
 
 afk = 0;
+
+smallCogOwned = false;
+bigCogOwned = false;
+handCrankOwned = false;
