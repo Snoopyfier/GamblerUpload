@@ -13,3 +13,5 @@ popVisible = false;
 leftHand = 0;
 rightHand = 0;
 mana = 0;
+
+afk = 0;

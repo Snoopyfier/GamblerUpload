@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"Script4",
+  "%Name":"hintHandling",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"Script4",
+  "name":"hintHandling",
   "parent":{
     "name":"Scripts",
     "path":"folders/Scripts.yy",
